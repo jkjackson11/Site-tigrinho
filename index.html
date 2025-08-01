@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Tigrinho - O Mundo dos Tigres</title>
+    <meta name="description" content="Descubra o fascinante mundo dos tigres - características, habitat, conservação e curiosidades sobre estes magníficos felinos.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #ff6b35;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #ff6b35;
+        }
+
+        main {
+            margin-top: 80px;
+            padding: 2rem 0;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            margin: 2rem 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #f0f0f0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            background: white;
+            padding: 3rem;
+            margin: 2rem 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .content-section h2 {
+            color: #ff6b35;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #ff6b35;
+            padding-bottom: 0.5rem;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .tiger-emoji {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .stat-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border-left: 4px solid #ff6b35;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff6b35;
+            display: block;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: background 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .btn:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .content-section {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🐅 Site Tigrinho</div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#facts">Curiosidades</a></li>
+                <li><a href="#conservation">Conservação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home" class="hero">
+            <h1>🐅 Bem-vindos ao Mundo dos Tigres</h1>
+            <p>Descubra os segredos e a majestade dos maiores felinos do mundo. Uma jornada fascinante pelo reino dos tigres!</p>
+            <a href="#about" class="btn">Explorar Agora</a>
+        </section>
+
+        <section id="about" class="content-section">
+            <h2>Sobre os Tigres</h2>
+            <p>Os tigres são os maiores felinos selvagens do mundo e um dos animais mais icônicos e respeitados da natureza. Com suas listras distintivas e presença majestosa, eles são predadores apex que dominaram as florestas e savanas da Ásia por milhões de anos.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <span class="tiger-emoji">🏃‍♂️</span>
+                    <h3>Velocidade</h3>
+                    <p>Podem correr até 65 km/h em rajadas curtas</p>
+                </div>
+                <div class="feature-card">
+                    <span class="tiger-emoji">💪</span>
+                    <h3>Força</h3>
+                    <p>Capazes de derrubar presas 10 vezes maiores que eles</p>
+                </div>
+                <div class="feature-card">
+                    <span class="tiger-emoji">🌙</span>
+                    <h3>Visão Noturna</h3>
+                    <p>Visão 6 vezes melhor que humanos no escuro</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="facts" class="content-section">
+            <h2>Estatísticas Impressionantes</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number">300kg</span>
+                    <span>Peso máximo</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3.9m</span>
+                    <span>Comprimento máximo</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15-20</span>
+                    <span>Anos de vida</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">13</span>
+                    <span>Países de origem</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="conservation" class="content-section">
+            <h2>Conservação dos Tigres</h2>
+            <p>Infelizmente, os tigres estão em perigo de extinção. No início do século XX, havia cerca de 100.000 tigres selvagens. Hoje, restam apenas cerca de 3.900 tigres na natureza.</p>
+            
+            <h3>Principais Ameaças:</h3>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Perda de habitat devido ao desmatamento</li>
+                <li>Caça ilegal para comércio de partes do corpo</li>
+                <li>Conflitos com comunidades humanas</li>
+                <li>Mudanças climáticas</li>
+            </ul>
+
+            <h3>Como Ajudar:</h3>
+            <ul style="margin: 1rem 0; padding-left: 2rem;">
+                <li>Apoie organizações de conservação</li>
+                <li>Evite produtos derivados de tigres</li>
+                <li>Conscientize outras pessoas</li>
+                <li>Visite santuários responsáveis</li>
+            </ul>
+
+            <a href="#" class="btn">Saiba Como Ajudar</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Site Tigrinho. Todos os direitos reservados. Feito com ❤️ para a conservação dos tigres.</p>
+            <p>🐅 Juntos pela preservação dos tigres! 🐅</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add some interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate feature cards on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe feature cards
+            document.querySelectorAll('.feature-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
